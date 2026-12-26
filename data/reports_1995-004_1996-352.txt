@@ -1,0 +1,28 @@
+https://cneos.jpl.nasa.gov/fireballs/lc/1995.004.041617.pdf
+
+Bolide Detection Notification: 1995-004
+At 04:16:17 UT on 4 January 1995, sensors aboard U. S. Government satellites recorded the flash
+signature of a large meteoroid entry into the atmosphere. Location of the flash was 46.4N, 12.1E.
+Based on the visible-light intensity-time signature, peak brightness of the flash was determined to be
+approximately 1.2E10 watts/steradian, and total radiated flash energy 4.1E10 joules (6000K blackbody
+model).
+Intensity-time signature of the event and integrated intensity are depicted on the plots below. On the
+intensity-time plot one count on the vertical axis corresponds to 2.35E8 watts/steradian.  On the
+integrated intensity plot, one count represents 1.0E7 joules radiated energy.
+Intensity vs. Time
+Integrated Intensity
+
+
+https://cneos.jpl.nasa.gov/fireballs/lc/1996.352.041617.pdf
+
+Bolide Detection Notification: 1996-352
+At 04:16:17 UT on 17 December 1996, sensors aboard U. S. Government satellites recorded the flash
+signature of a large meteoroid entry into the atmosphere. Location of the flash was 34.1N, 37.2W.
+Based on the visible-light intensity-time signature, peak brightness of the flash was determined to be
+approximately 1.2E10 watts/steradian, and total radiated flash energy 4.1E10 joules (6000K blackbody
+model).
+Intensity-time signature of the event and integrated intensity are depicted on the plots below. On the
+intensity-time plot one count on the vertical axis corresponds to 2.35E8 watts/steradian.  On the
+integrated intensity plot, one count represents 1.0E7 joules radiated energy.
+Intensity vs. Time
+Integrated Intensity

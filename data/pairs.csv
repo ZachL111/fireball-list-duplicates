@@ -1,0 +1,21 @@
+pair,time_ut,light_curve_report,latitude_deg,longitude_deg,altitude_km,speed_km_s,radiated_energy_1e10_J,impact_energy_kt,first_copy,added_june_2025,difference,right_entry,evidence,flagged_2026-11-01
+1,2000-05-29 16:46:28,,,,,,6.0,0.19,2016-09-25,no,hour (2 h),not known,,no
+1,2000-05-29 18:46:28,2000.150.184628.txt,,,,,6.0,0.19,2025-06-29,yes,hour (2 h),not known,,no
+2,2002-06-02 04:28:20,,34.0,21.0,,,450.0,8.8,2016-09-25,no,day (4 days),no,published in 2002 under 6 June,yes
+2,2002-06-06 04:28:20,2002.157.042820.txt,34.0,21.0,,,450.0,8.8,2025-06-29,yes,day (4 days),yes,published in 2002 under 6 June,yes
+3,2007-06-11 09:47:05,,-23.4,-170.9,35.2,17.0,4.9,0.16,2015-09-05,no,"day (1 day), north and south",not known,,no
+3,2007-06-10 09:47:05,2007.161.094705.txt,23.4,-170.9,,,4.9,0.16,2025-06-29,yes,"day (1 day), north and south",not known,,no
+4,2008-03-15 11:29:55,,28.0,-41.5,26.7,12.9,5.0,0.16,2015-09-05,no,"month (2 months), energy",not known,not decided; 15 May was entered first and has the report; from 2016 to 2022 the list held 15 March alone,yes
+4,2008-05-15 11:29:55,2008.136.112955.pdf,28.0,-41.5,,,8.0,0.25,2015-08-12,no,"month (2 months), energy",not known,not decided; 15 May was entered first and has the report; from 2016 to 2022 the list held 15 March alone,yes
+5,2009-05-13 20:20:16,,,,,,7.3,0.23,2016-08-13,no,"hour (2 h), energy",not known,,no
+5,2009-05-13 22:20:16,2009.133.222016.txt,,,,,7.61,0.24,2025-06-29,yes,"hour (2 h), energy",not known,,no
+6,2011-04-27 11:21:44,,,,,,2.4,0.086,2016-08-13,no,"day (10 days), energy",unlikely,"order of entry in 2016, an indication",no
+6,2011-04-17 11:21:44,2011.107.112144.txt,,,,,7.81,0.24,2016-08-13,no,"day (10 days), energy",likely,"order of entry in 2016, an indication",no
+7,2011-04-27 20:38:09,,1.4,-126.6,28.7,,22.0,0.61,2015-07-06,no,"day (10 days), energy",unlikely,"order of entry in 2015, an indication",yes
+7,2011-04-17 20:38:09,2011.107.203809.txt,1.4,-126.6,,,27.8,0.75,2025-06-29,yes,"day (10 days), energy",likely,"order of entry in 2015, an indication",yes
+8,2011-08-20 20:01:37,,-27.2,-2.8,,,2.3,0.082,2015-06-07,no,"hour (2 h), energy",not known,,no
+8,2011-08-20 22:01:37,2011.232.220137.txt,-27.2,-2.8,,,2.73,0.096,2025-06-29,yes,"hour (2 h), energy",not known,,no
+9,2017-10-09 12:51:48,,-18.3,-64.1,,,3.0,0.1,2018-07-22,no,time of day (12 h 5 min 16 s),yes,"light curve recorded by GOES-16 at 12:51:48, infrasound at two stations",yes
+9,2017-10-09 00:46:32,2017.282.004632.txt,-18.3,-64.1,,,3.0,0.1,2025-06-29,yes,time of day (12 h 5 min 16 s),no,"light curve recorded by GOES-16 at 12:51:48, infrasound at two stations",yes
+10,2022-03-24 03:43:42,,1.9,-20.6,56.7,18.2,7.6,0.24,2022-08-10,no,"day (1 day less 1 s), energy",no,infrasound at Ascension Island on 25 March,yes
+10,2022-03-25 03:43:41,2022.084.034341.txt,1.9,-20.6,,,2.1,0.076,2025-06-29,yes,"day (1 day less 1 s), energy",yes,infrasound at Ascension Island on 25 March,yes

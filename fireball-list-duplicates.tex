@@ -1,0 +1,502 @@
+% Compile twice with pdfLaTeX or once with Tectonic. All references are embedded below.
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
+            headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,55,87}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+    pdfauthor={Zachary J. Lewis},
+    pdftitle={Ten probable duplicate entries in the CNEOS fireball database},
+    pdfsubject={Meteoroids and fireball data},
+    pdfkeywords={fireball, bolide, CNEOS, duplicate entries, light curve, lightning mapper, infrasound}]{hyperref}
+\urlstyle{same}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2.0em}
+\clubpenalty=10000
+\widowpenalty=9000
+\displaywidowpenalty=6000
+\raggedbottom
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+
+\theoremstyle{definition}
+\newtheorem{result}{Result}[section]
+\newcommand{\degr}{^\circ}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\normalfont\small\color{ink}\hfil
+    \textsc{Ten probable duplicate entries in the CNEOS fireball database}\hfil\llap{\thepage}}%
+ \def\@evenhead{\normalfont\small\color{ink}\rlap{\thepage}\hfil
+    \textsc{Zachary J. Lewis}\hfil}%
+ \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{paper}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+  {\color{ink}\LARGE\bfseries Ten Probable Duplicate Entries\\[3pt]
+      in the CNEOS Fireball Database\par}
+  \vspace{1em}
+  {\large Zachary J. Lewis\par}
+  \vspace{.3em}
+  {\small Independent researcher\quad
+     \href{mailto:zachthinksmedia@gmail.com}{\texttt{zachthinksmedia@gmail.com}}\par}
+  \vspace{.65em}
+  {\small December 2026\par}
+\end{center}
+
+\begin{abstract}
+The public fireball list of NASA's Center for Near Earth Object Studies (CNEOS) had 1074
+entries on 24 December 2026. Ten fireballs very probably stand in it twice, under two dates
+or two hours. The entries of a pair agree in minute and second, in position, or in both. A
+rule built on this agreement finds eight of the ten pairs, and in shuffled lists 0.14 on
+average and at most three. In every pair exactly one entry has a light-curve report,
+although 969 of the 996 entries up to June 2024 have one. The evidence is weakest for two
+pairs without a position whose energies differ. Eight pairs arose in June 2025, when an
+entry matching a report was added and the older entry stayed. The report is no proof of the
+right time, since the light curve filed under 9~October 2017, 00:46:32~UT, matches a flash
+that the satellite GOES-16 recorded at 12:51:48~UT. Independent records support one entry in
+three pairs, and older copies of the list point to one in two more. For the other five the
+right entry is not known. A public software project had noted five of the pairs before.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+CNEOS publishes a list of fireballs detected by U.S.\ Government sensors, with time,
+position, altitude and energy for most events \cite{cneos}. It is the main public record of
+the impacts of metre-sized objects, and orbits and physical properties have been derived
+from it \cite{pena2022}. Most entries also have a light-curve report, which shows the light
+of the flash against time. In June 2025 CNEOS replaced the files of these reports, added
+several events and revised many others \cite{notes}.
+
+The largest added event is a fireball over the Mediterranean on 6~June 2002 at 04:28:20~UT.
+The list already had an entry of 2~June 2002 with the same time of day, position and energy,
+and now holds both. We collect such cases, show how they arose and ask which entry is right.
+
+\begin{result}\label{res:main}
+Ten fireballs very probably stand in the list twice (Table~\ref{tab:pairs}). In every pair
+exactly one entry has a light-curve report, and in eight this entry was added in June 2025
+while the older one stayed. Independent records support one entry in three pairs, once
+against the report, and the order of the rows in older copies gives an indication in two
+more.
+\end{result}
+
+\paragraph{Earlier work.} A public software project on the interstellar object 3I/ATLAS
+noted five of the ten pairs, numbers 2, 4, 7, 9 and 10, on 1~November 2026, when they had
+produced a false cluster in a test of fireball positions \cite{samizdat}. It leaves out the
+later entry of each pair, which for 2002, 2017 and 2022 is the right one according to the
+evidence below. For two pairs earlier papers support one entry. They describe the fireball
+of 6~June 2002 \cite{brown2002} and that of 9~October 2017, 12:51:48~UT
+\cite{jenniskens2018,ott2021}. Duran and Loeb \cite{duran2026} and Davis \cite{davis2026}
+counted changes between versions of the list, and Pe\~na-Asensio et al.\ \cite{pena2025}
+studied errors of single entries, without mention of repeated ones. We found no earlier
+report of the other five pairs. We add these five, the origin of all ten, the comparison
+with the light-curve reports and the infrasound of March 2022.
+
+\section{Data}\label{sec:data}
+
+Of the 1074 entries of 24~December 2026, 888 have a position to a tenth of a degree, 602 an
+altitude and 363 a speed. All have a radiated energy, which is the light recorded by the
+sensors, and an impact energy in kilotons of TNT, computed from it with a relation of Brown
+et al.\ \cite{brown2002}.
+
+There are 969 light-curve reports \cite{reports}, 151 with pictures only and 818 with the
+curve in numbers, which became available in June 2025. The newest is that of 3~June 2024. Of
+the 996 entries up to that date only 27 have no report.
+
+From the Internet Archive we used 39 of its older copies of the list, made between
+10~September 2013 and 7~October 2026, and the index of the reports of 12~June 2024, which
+was the same on 3~June 2025. The copies of 28~May and 29~June 2025 enclose the revision.
+
+\section{The ten pairs}\label{sec:pairs}
+
+\subsection{Search}\label{sec:search}
+
+We noticed the pair of March 2022 first and then searched the list with a rule. Two entries
+form a pair if their times agree in minute and second within 2~s and their positions within
+$0.15\degr$ in latitude and longitude. If the hour agrees as well, the signs of the
+coordinates may differ. If a position is missing, the times must lie between 1 and 24 whole
+hours apart and the radiated energies must agree within a tenth. The rule finds eight pairs.
+
+Two more pairs do not meet the rule. The entries of 9~October 2017 have the same position
+and energy but lie 12~h 5~min 16~s apart. Those of 17 and 27~April 2011, 11:21:44~UT, have
+no position and lie ten days apart. With a limit of two months for such entries at the same
+time of day, chosen when this pair was already known, the rule finds only this pair in the
+copy of 28~May 2025, where the energies were still equal.
+
+\begin{table}[t]
+\centering
+\caption{The ten pairs in the CNEOS list of 24 December 2026, first the entry without a
+light-curve report, then the entry with one. An asterisk marks entries added in June 2025. The
+energies are the radiated energy ($10^{10}$~J) and the impact energy (kt).}
+\label{tab:pairs}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{@{}rllrrll@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Energy} & & \\
+\cmidrule(lr){4-5}
+No. & Date and time (UT) & Position & $10^{10}$\,J & kt & Difference & Right entry\\
+\midrule
+1  & 29 May 2000, 16:46:28        & not given & 6.0\phantom{0} & 0.19\phantom{0} & 2 hours & not known\\
+   & 29 May 2000, 18:46:28\,*     & not given & 6.0\phantom{0} & 0.19\phantom{0} & & \\[1.5pt]
+2  & 2 June 2002, 04:28:20        & $34.0\degr$N, $21.0\degr$E & 450\phantom{.00} & 8.8\phantom{00} & 4 days & 6 June,\\
+   & 6 June 2002, 04:28:20\,*     & $34.0\degr$N, $21.0\degr$E & 450\phantom{.00} & 8.8\phantom{00} & & paper of 2002\\[1.5pt]
+3  & 11 June 2007, 09:47:05       & $23.4\degr$S, $170.9\degr$W & 4.9\phantom{0} & 0.16\phantom{0} & 1 day, & not known\\
+   & 10 June 2007, 09:47:05\,*    & $23.4\degr$N, $170.9\degr$W & 4.9\phantom{0} & 0.16\phantom{0} & north and south & \\[1.5pt]
+4  & 15 March 2008, 11:29:55      & $28.0\degr$N, $41.5\degr$W & 5.0\phantom{0} & 0.16\phantom{0} & 2 months, & not known\\
+   & 15 May 2008, 11:29:55        & $28.0\degr$N, $41.5\degr$W & 8.0\phantom{0} & 0.25\phantom{0} & energy & \\[1.5pt]
+5  & 13 May 2009, 20:20:16        & not given & 7.3\phantom{0} & 0.23\phantom{0} & 2 hours, & not known\\
+   & 13 May 2009, 22:20:16\,*     & not given & 7.61 & 0.24\phantom{0} & energy & \\[1.5pt]
+6  & 27 April 2011, 11:21:44      & not given & 2.4\phantom{0} & 0.086 & 10 days, & 17 April likely,\\
+   & 17 April 2011, 11:21:44      & not given & 7.81 & 0.24\phantom{0} & energy & order of rows\\[1.5pt]
+7  & 27 April 2011, 20:38:09      & $1.4\degr$N, $126.6\degr$W & 22.0\phantom{0} & 0.61\phantom{0} & 10 days, & 17 April likely,\\
+   & 17 April 2011, 20:38:09\,*   & $1.4\degr$N, $126.6\degr$W & 27.8\phantom{0} & 0.75\phantom{0} & energy & order of rows\\[1.5pt]
+8  & 20 August 2011, 20:01:37     & $27.2\degr$S, $2.8\degr$W & 2.3\phantom{0} & 0.082 & 2 hours, & not known\\
+   & 20 August 2011, 22:01:37\,*  & $27.2\degr$S, $2.8\degr$W & 2.73 & 0.096 & energy & \\[1.5pt]
+9  & 9 October 2017, 12:51:48     & $18.3\degr$S, $64.1\degr$W & 3.0\phantom{0} & 0.1\phantom{00} & 12 h 5 min & 12:51:48,\\
+   & 9 October 2017, 00:46:32\,*  & $18.3\degr$S, $64.1\degr$W & 3.0\phantom{0} & 0.1\phantom{00} & & GOES-16, infrasound\\[1.5pt]
+10 & 24 March 2022, 03:43:42      & $1.9\degr$N, $20.6\degr$W & 7.6\phantom{0} & 0.24\phantom{0} & 1 day, & 25 March,\\
+   & 25 March 2022, 03:43:41\,*   & $1.9\degr$N, $20.6\degr$W & 2.1\phantom{0} & 0.076 & energy & infrasound\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A wider comparison, made later, asked for agreement in any two of position (within
+$0.2\degr$ whatever the signs), energy (within a tenth) and clock time (within 2~s, or in
+minute and second alone for entries less than three days apart). Only 12 of the 576,201
+combinations of two entries agree in this way. Nine are pairs of Table~\ref{tab:pairs}, all
+but number~6, whose energies now differ. In the other three both entries have a report, and
+two of these are evidently chance agreements. The third joins 4~January 1995 and 17~December
+1996, with the same time of day and energy but 4333~km apart. Their reports show the same
+two pictures of the light curve, identical to the last byte, so at least one contains
+material of another fireball. We do not count an eleventh pair, since these may be two
+fireballs, one of them with the wrong report. Two further combinations share only the
+position, within $0.15\degr$ and with the same signs, the entries of 11 and 31~August 2011
+and those of 3~September 2004 and 23~August 2009, and all four have a report.
+
+\subsection{Chance}\label{sec:chance}
+
+We applied the rule to shuffled lists, 10,000 of each kind. With positions and energies
+dealt out again separately, each among the entries that have them, it finds 0.14 pairs on
+average and at most three. Most of these come from the pairs themselves, whose times still
+agree. Without the ten entries that lack a report the average is 0.003 in 50,000 lists. With
+random times of day it finds 0.016 pairs on average and at most two, and a pair like
+number~6 in 65 of 10,000 lists. The pairs as a group are therefore not due to chance. The
+weakest are numbers~5 and~6, which have no position and unequal energies. Number~5 shares
+the shift of exactly two hours with pairs~1 and~8. The energies of number~6 were equal until
+June 2025, and its two dates are those of number~7.
+
+\subsection{Reports and origin of the pairs}\label{sec:origin}
+
+If the entries of a pair were two fireballs, both would be expected to have a report. In all
+ten pairs one entry has a report and the other has none, whereas two entries taken at random
+would both have one in 19 of 20 cases. We had settled before opening the index of the
+reports that three or more pairs with two different reports would speak against our reading,
+and there is none. The 17 other entries without a report do not appear in the wider
+comparison. In the older index 853 of the 929 entries up to August 2022 have a report, but
+none of the ten that lack one today, while the other entries of pairs 4 and 6 have theirs.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/copies.pdf}
+\caption{The copies of the list that hold the entries of the ten pairs. Blue: entry without a
+light-curve report. Orange: entry with one. The marks at the top are the 39 copies.}
+\label{fig:copies}
+\end{figure}
+
+Figure~\ref{fig:copies} shows in which copies of the list each entry stands. If each entry
+is matched with the nearest one in the later copy, 824 of the 1022 entries kept their time
+from 28~May to 29~June 2025 and 198 moved, 155 of them by 1~s and none by more than
+22~minutes. None of the moved entries had stood at the time of a present report before, and
+197 of them did so afterwards. No entry was taken out and 15 were added, 12 of them for
+fireballs before 2025, all at the time of a report. Eight of the 12 are the second entries
+of all pairs but 4 and 6. The first entries of these eight pairs stayed in the list.
+
+CNEOS announced that the revised data of the reports would be incorporated into the list
+\cite{reports}, and the copies suggest that this was done in June 2025. The fireball of
+8~January 2014, for example, moved by 57~km to the position in its report
+\cite{fernando2024}. An entry within minutes of a report took over its time. We infer that a
+report hours or days away from the older entry seemed to show a fireball not yet listed, so
+that an entry was added. CNEOS does not say how reports and entries were matched.
+
+Pairs 4 and 6 are older. The entries of 15~May and 15~March 2008 were made on 29~July and
+14~August 2015 with the same values. Of our copies those from 5~September 2015 to 17~June
+2016 hold both, the later ones only 15~March, until 15~May returns on 28~March 2022 with the
+energy of its report. Both entries of pair~6 were made on 19~July 2016, with equal energies
+until the revision.
+
+\section{Which entry is right}\label{sec:right}
+
+\subsection{6 June 2002}\label{sec:mediterranean}
+
+Brown et al.\ \cite{brown2002} published the light curve of this fireball in November 2002.
+Their table gives 6~June 2002, 04:28~UT, $34\degr$N, $21\degr$E, and an energy of 26~kt from
+infrasound, which is sound below the range of hearing and independent of the satellites. The
+entry of 6~June, which has the report, is therefore very probably right. The list gives
+8.8~kt, computed from the light alone.
+
+\subsection{9 October 2017}\label{sec:bolivia}
+
+Both entries give the same position in Bolivia and the same energy. The report is filed
+\mbox{under} 00:46:32~UT, the older entry under 12:51:48~UT. Jenniskens et al.\
+\cite{jenniskens2018} list the fireball at 12:51:48~UT among ten recorded by the lightning
+mapper on GOES-16, a weather satellite of the National Oceanic and Atmospheric
+Administration (NOAA). This camera watches for flashes at a wavelength of 777~nm, 500 times
+a second. Ott et al.\ \cite{ott2021} found the infrasound of the fireball at stations in
+Bolivia and Paraguay, at times and from directions that fit 12:51:48~UT. With the listed
+position the first arrivals give mean speeds of 0.31~km/s. From 00:46:32~UT the sound would
+have taken more than twelve hours.
+
+NASA's list of fireballs seen by the lightning mappers \cite{glmsite} has the mapper's
+record, 430 detections from 0.2 to 1.5~s after 12:51:48~UT, centred 64~km from the listed
+position. We compared the light curve of the report with this flash
+(Figure~\ref{fig:records}a), both in steps of 5~ms and smoothed over 20~ms. From every
+report we first subtract its background, the median of its lowest three tenths. The highest
+correlation reached when one is shifted against the other is 0.93, the best of all 818
+reports with numbers. The next reaches 0.89. The three main maxima of both curves agree
+within 10~ms. The subtraction matters, since a curve counts as zero outside its record and
+the background of this report is 0.18 of its peak. Without it the correlation is 0.87 and 14
+other reports reach more. With four other estimates of the background, from the lowest tenth
+or half or from the first or last five values, it is 0.92 to 0.93, the best in each case.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/records.pdf}
+\caption{(a) The flash recorded by GOES-16 on 9 October 2017 and the light curve of the report
+filed under 00:46:32~UT, placed where they match best. (b) Highest F ratio at Ascension Island
+from the direction of the listed position. Dashed: highest value of 49 other nights.}
+\label{fig:records}
+\end{figure}
+
+For 83 other fireballs of 2019 to 2024 with both records and a flash of at least 0.25~s the
+median is 0.93 for the same fireball and 0.77 for different ones. The right report is the
+best of all 818 for 18 of the 83, so some curves are much alike, but a wrong report would
+take the first place only about once in 818 cases. None of the 83 flashes matches the report
+of 2017 equally well. The measure was chosen on these fireballs, after two simpler ones had
+failed and before the flash of 2017 was opened. It includes the subtraction. Without it the
+medians and the 18 stay the same, but one of the 83 flashes matches the report of 2017
+slightly better than the right one does. The text and the first 30 of the 296 values of the
+report of 2017 had been seen by then. The ranking among all reports was added later.
+
+We therefore assign the report to the flash of 12:51:48~UT and take the older entry as the
+right one. NASA looked for the flash because of the CNEOS entry, but its times are those of
+the satellite. The mapper's public archive begins in 2018, so 00:46:32~UT cannot be checked
+there.
+
+\subsection{25 March 2022}\label{sec:ascension}
+
+The two entries have the same position over the equatorial Atlantic, 1289~km from the
+infrasound array I50GB on Ascension Island \cite{imsdata} with its eight pressure sensors.
+Sound from there arrives from a bearing of $327\degr$, 63 to 90 minutes after the flash for
+mean speeds of 0.34 to 0.24~km/s. We examined these minutes on both nights and on 49 others
+between 26~February and 20~April 2022. The nights of 23 and 26~March had been left out
+beforehand, and there is no recording for 16~March. The measure is the F ratio, which
+compares the sound that a passing wave brings to all sensors with the part that differs
+between them, in windows of 60~s every 20~s and within $12\degr$ of this bearing. We take
+the geometric mean of the ratios in two bands, 0.4 to 1.6~Hz and 1 to 3.5~Hz.
+
+On the other nights the highest F ratio is 3.3 in the median and 7.0 at most. We had settled
+before opening the two recordings in question that a signal must exceed all other nights. On
+25~March the ratio reaches 11.6, from $327\degr$ (Figure~\ref{fig:records}b), and it exceeds
+7.0 three times between 70 and 74 minutes after the listed time, at mean speeds of 0.29 to
+0.31~km/s. On 24~March it is 3.2, a value reached on 26 of the 49 other nights, although
+that entry has the larger energy. The noise of that night would probably not have hidden
+such a signal, since the two recordings added at the same clock times still give 8.0 from
+$327\degr$. A second measure, which looks for short bursts and was added after the other
+nights had been examined and before the two recordings in question were opened, gives the
+same answer. We therefore place the fireball on 25~March, the date of the report.
+
+\subsection{The other seven pairs}\label{sec:others}
+
+For April 2011 the order of the rows gives an indication. The web pages of 2013 to 2016
+carry in their source text a hidden column headed ``Date Received'' with a time for each of
+693 rows. Most of these times follow one another within a minute, so we take them as the
+times of entry. A session ends with a pause of more than ten minutes. In 12 of the 19
+sessions with ten or more rows the entries, 296 in all, are sorted by the day of the month,
+evidently because they came from lists in this order. The day falls back only seven times,
+four times where a new list begins and three times after a row of pairs 6 and 7. The entry
+of 27~April 2011, 20:38:09~UT, stands between rows of 16~May and 21~February 2011, and that
+of 11:21:44~UT between rows of 16~February 2008 and 18~August 2011. A row of 17~April would
+fit both places, one of 27~April neither. The sources therefore seem to have said 17~April,
+the date of both reports. The order shows only what the sources said. The entry of 2~June
+2002, for example, stands between rows of 2 and 3~April 2002, where that date belongs,
+although the evidence is for 6~June. The other entry of pair~6 stands between 9~September
+2008 and 11~August 2011, where neither date belongs.
+
+For pairs 1, 3, 4, 5 and 8 the right entry is not known. In pairs 1, 5 and 8 the older entry
+lies exactly two hours before the report, which suggests a common cause but not which hour
+is right. In pair~3 day and hemisphere are open. In pair~4 the indications disagree. The
+entry of 15~May was made first and has the report, but the list dropped it in 2016 and held
+15~March alone for more than five years.
+
+\section{Consequences}\label{sec:consequences}
+
+Ten surplus entries in a list of 1074 hardly change impact rates. Of the 119 entries that
+reach 1~kt only that of June 2002 is a double. Studies of single events are affected more,
+since an orbit or a search for the sound of a fireball needs the right date. Orbits have
+been computed from the entries of 11~June 2007 \cite{pena2022} and 24~March 2022
+\cite{frazer2026}. Until the list is revised again, users can leave out the entries that
+Table~\ref{tab:pairs} does not support and count each of the five open pairs once. The
+entries without a report should not simply be deleted, since only they give an altitude in
+pairs 3, 4, 7 and 10 and a speed in pairs 3, 4 and 10.
+
+\section{Limitations}\label{sec:limits}
+
+Independent records exist for three of the ten pairs. For the others the case rests on the
+agreement of time, position and energy, on the single report and the history of the entries.
+The last two are linked, since entries were apparently added because of the reports. CNEOS
+calls the added events new \cite{notes}, which we read differently for eight of them. A
+fireball listed twice with different minutes and another position or energy would escape
+both searches, so more pairs may exist.
+
+The result for March 2022 rests on one array. Sound from a fireball at this distance is not
+always recorded, so a silent night does not exclude a fireball, and on many nights the array
+receives a weaker natural signal from nearly the same direction. The infrasound times of
+2017 are quoted from Ott et al.\ \cite{ott2021} and were not measured again.
+
+An independent record of a fireball at a rejected date or hour would refute that pair. The
+original detections would show the right entry of every pair.
+
+\section{Data and verification}\label{sec:verification}
+
+The program \code{verify.py} recomputes the numbers in this paper from the files in
+\code{data/} and compares them with the printed values, except those quoted from the
+literature. The second measure of Section~\ref{sec:ascension} is not included. The 49 other
+nights are included as a table and the light curves as extracts. Table~\ref{tab:pairs} is
+available as \code{data/pairs.csv}. The expected output is in \code{verification.txt}, and
+all files are at
+\href{https://github.com/ZachL111/fireball-list-duplicates}{\mbox{github.com/ZachL111/fireball-list-duplicates}}.
+
+\paragraph{Data and acknowledgements.} The fireball list and the light-curve reports come
+from CNEOS at NASA's Jet Propulsion Laboratory, earlier versions of the list from the
+Internet Archive. The infrasound recordings were accessed from the NSF NGF data archive
+operated by EarthScope Consortium (NSF award 2435260), network IM. NOAA Geostationary
+Operational Environmental Satellites (GOES) 16, 17, 18 \& 19 was accessed on 24~December
+2026 from \url{https://registry.opendata.aws/noaa-goes}. This research has made use of the
+\href{https://neo-bolide.ndc.nasa.gov/}{\mbox{neo-bolide.ndc.nasa.gov}} website, which was
+developed and operated by NASA's Asteroid Threat Assessment Project thanks to funding from
+NASA's Planetary Defense Coordination Office. Sources, terms and details are in
+\code{data/README.md}.
+
+\section*{AI assistance and verification}
+
+This is an unrefereed preprint and has not undergone human peer review. Zachary J.\ Lewis is
+the sole author. The author credits Claude Opus 5.6 and Claude Fable 5.2 (Anthropic) as AI
+research assistants. AI tools helped find the duplicates, write the analysis code and
+prepare the manuscript. The checks in \code{verify.py} cover the arithmetic and the stated
+comparisons, not the correctness of the source data.
+
+{\small
+\begin{thebibliography}{99}
+\bibitem{brown2002}
+P.~Brown, R.~E. Spalding, D.~O. ReVelle, E.~Tagliaferri, and S.~P. Worden,
+\emph{The flux of small near-Earth objects colliding with the Earth},
+Nature \textbf{420} (2002), 294--296.
+\href{https://doi.org/10.1038/nature01238}{doi:10.1038/nature01238}.
+
+\bibitem{davis2026}
+J.~W. Davis,
+\emph{Checking NASA: exact checks on public space data},
+version~2, Zenodo, 21 December 2026.
+\href{https://doi.org/10.5281/zenodo.25095930}{doi:10.5281/zenodo.25095930}.
+
+\bibitem{duran2026}
+V.~Duran and A.~Loeb,
+\emph{Calibration of CNEOS fireball velocities and the robustness of nominally hyperbolic events},
+New Astron.\ \textbf{131} (2027), 102688.
+\href{https://doi.org/10.1016/j.newast.2026.102688}{doi:10.1016/j.newast.2026.102688}.
+
+\bibitem{fernando2024}
+B.~Fernando et al.,
+\emph{Seismic and acoustic signals from the 2014 `interstellar meteor'},
+Geophys.\ J.\ Int.\ \textbf{238} (2024), 1027--1039.
+\href{https://doi.org/10.1093/gji/ggae202}{doi:10.1093/gji/ggae202}.
+
+\bibitem{frazer2026}
+M.~A. Frazer, H.~A.~R. Devillepoix, and S.~E. Deam,
+\emph{Simulated LSST observations of real metre-scale imminent impactors},
+Publ.\ Astron.\ Soc.\ Aust.\ \textbf{43} (2026), e071.
+\href{https://doi.org/10.1017/pasa.2026.10206}{doi:10.1017/pasa.2026.10206}.
+
+\bibitem{jenniskens2018}
+P.~Jenniskens et al.,
+\emph{Detection of meteoroid impacts by the Geostationary Lightning Mapper on the GOES-16 satellite},
+Meteorit.\ Planet.\ Sci.\ \textbf{53} (2018), 2445--2469.
+\href{https://doi.org/10.1111/maps.13137}{doi:10.1111/maps.13137}.
+Table of the ten bolides also in NOAA NESDIS,
+\emph{Flashes in the Sky: How the Lightning Sensor on a Weather Satellite Can Also Track Meteoroids}, 20 July 2018,
+\href{https://www.nesdis.noaa.gov/news/flashes-the-sky-how-the-lightning-sensor-weather-satellite-can-also-track-meteoroids}{nesdis.noaa.gov}.
+
+\bibitem{glmsite}
+NASA Asteroid Threat Assessment Project,
+\emph{Bolide Detections from Geostationary Lightning Mapper},
+\href{https://neo-bolide.ndc.nasa.gov/}{neo-bolide.ndc.nasa.gov}, read 24 December 2026,
+with the
+\href{https://neo-bolide.ndc.nasa.gov/\#/eventdetail/5d0d4644bceaa433f042ae47}{record of 9 October 2017}.
+
+\bibitem{cneos}
+NASA/JPL Center for Near Earth Object Studies,
+\emph{Fireball and Bolide Data},
+\href{https://cneos.jpl.nasa.gov/fireballs/}{\nolinkurl{cneos.jpl.nasa.gov/fireballs}}, read
+24 December 2026.
+
+\bibitem{reports}
+NASA/JPL Center for Near Earth Object Studies,
+\emph{Fireballs: Lightcurve Data},
+\href{https://cneos.jpl.nasa.gov/fireballs/lc/}{\nolinkurl{cneos.jpl.nasa.gov/fireballs/lc}}, read 24 December 2026, with the report \emph{Bolide Detection Notification: 2017-282}, \href{https://cneos.jpl.nasa.gov/fireballs/lc/2017.282.004632.txt}{2017.282.004632.txt}.
+
+\bibitem{notes}
+NASA/JPL Center for Near Earth Object Studies,
+\emph{Fireballs: Operational Notes}, entry of 23 June 2025,
+\href{https://cneos.jpl.nasa.gov/fireballs/notes.html}{\nolinkurl{cneos.jpl.nasa.gov/fireballs/notes.html}},
+read 24 December 2026.
+
+\bibitem{ott2021}
+T.~Ott et al.,
+\emph{Infrasound signals of fireballs detected by the Geostationary Lightning Mapper},
+Astron.\ Astrophys.\ \textbf{654} (2021), A98.
+\href{https://doi.org/10.1051/0004-6361/202141106}{doi:10.1051/0004-6361/202141106}.
+
+\bibitem{pena2022}
+E.~Pe\~na-Asensio, J.~M. Trigo-Rodr\'{\i}guez, and A.~Rimola,
+\emph{Orbital Characterization of Superbolides Observed from Space: Dynamical Association with Near-Earth Objects,
+Meteoroid Streams, and Identification of Hyperbolic Meteoroids},
+Astron.\ J.\ \textbf{164} (2022), 76.
+\href{https://doi.org/10.3847/1538-3881/ac75d2}{doi:10.3847/1538-3881/ac75d2}.
+
+\bibitem{pena2025}
+E.~Pe\~na-Asensio, H.~Socas-Navarro, and D.~Z. Seligman,
+\emph{Error dependencies in the space-based CNEOS fireball database},
+Astron.\ Astrophys.\ \textbf{701} (2025), A202.
+\href{https://doi.org/10.1051/0004-6361/202554224}{doi:10.1051/0004-6361/202554224}.
+
+\bibitem{samizdat}
+Samizdat-Publications,
+\emph{3i-atlas-anomaly-console}, file \texttt{data/\allowbreak spatial-test.json},
+commit \texttt{c0684212} of 1 November 2026. GitHub repository,
+\href{https://github.com/Samizdat-Publications/3i-atlas-anomaly-console/blob/c0684212ac8e4073ffb1077c793299a43c121101/data/spatial-test.json}{github.com/\allowbreak Samizdat-Publications/\allowbreak 3i-atlas-anomaly-console}.
+
+\bibitem{imsdata}
+Various Institutions,
+\emph{International Miscellaneous Stations}, network IM,
+International Federation of Digital Seismograph Networks (1965).
+\href{https://doi.org/10.7914/vefq-vh75}{doi:10.7914/vefq-vh75}.
+
+\end{thebibliography}
+}
+
+\end{document}

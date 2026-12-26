@@ -1,0 +1,3 @@
+station,country,latitude_deg,longitude_deg,signal_start_ut,signal_end_ut,back_azimuth_deg
+I08BO,Bolivia,-16.22,-68.45,2017-10-09 13:19:28,2017-10-09 13:24:40,122
+I41PY,Paraguay,-26.34,-57.31,2017-10-09 13:51:56,2017-10-09 13:56:20,317.9

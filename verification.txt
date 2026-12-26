@@ -1,0 +1,112 @@
+Section 2. The list, its older copies and the light-curve reports
+  [PASS] 1074 entries on 24 December 2026, 888 with a position, 602 with an altitude, 363 with a speed
+  [PASS] 39 archived copies from 2013-09-10 to 2026-10-07, the 16 up to 2016-09-25 as web pages
+  [PASS] 969 light-curve reports, 818 as numbers and 151 as pictures, the newest for 2024-06-03 01:13:51
+  [PASS] 996 entries up to that date, 27 of them without a report, 969 with one
+
+Section 3.1. Search (the ten pairs, first line: no report, second line: with a report)
+     1  2000-05-29 16:46:28      -      -     - km     - km/s    6.0 x 10^10 J   0.19 kt  right: not known
+        2000-05-29 18:46:28      -      -     - km     - km/s    6.0 x 10^10 J   0.19 kt  right: not known
+     2  2002-06-02 04:28:20   34.0   21.0     - km     - km/s  450.0 x 10^10 J    8.8 kt  right: no
+        2002-06-06 04:28:20   34.0   21.0     - km     - km/s  450.0 x 10^10 J    8.8 kt  right: yes
+     3  2007-06-11 09:47:05  -23.4 -170.9  35.2 km  17.0 km/s    4.9 x 10^10 J   0.16 kt  right: not known
+        2007-06-10 09:47:05   23.4 -170.9     - km     - km/s    4.9 x 10^10 J   0.16 kt  right: not known
+     4  2008-03-15 11:29:55   28.0  -41.5  26.7 km  12.9 km/s    5.0 x 10^10 J   0.16 kt  right: not known
+        2008-05-15 11:29:55   28.0  -41.5     - km     - km/s    8.0 x 10^10 J   0.25 kt  right: not known
+     5  2009-05-13 20:20:16      -      -     - km     - km/s    7.3 x 10^10 J   0.23 kt  right: not known
+        2009-05-13 22:20:16      -      -     - km     - km/s   7.61 x 10^10 J   0.24 kt  right: not known
+     6  2011-04-27 11:21:44      -      -     - km     - km/s    2.4 x 10^10 J  0.086 kt  right: unlikely
+        2011-04-17 11:21:44      -      -     - km     - km/s   7.81 x 10^10 J   0.24 kt  right: likely
+     7  2011-04-27 20:38:09    1.4 -126.6  28.7 km     - km/s   22.0 x 10^10 J   0.61 kt  right: unlikely
+        2011-04-17 20:38:09    1.4 -126.6     - km     - km/s   27.8 x 10^10 J   0.75 kt  right: likely
+     8  2011-08-20 20:01:37  -27.2   -2.8     - km     - km/s    2.3 x 10^10 J  0.082 kt  right: not known
+        2011-08-20 22:01:37  -27.2   -2.8     - km     - km/s   2.73 x 10^10 J  0.096 kt  right: not known
+     9  2017-10-09 12:51:48  -18.3  -64.1     - km     - km/s    3.0 x 10^10 J    0.1 kt  right: yes
+        2017-10-09 00:46:32  -18.3  -64.1     - km     - km/s    3.0 x 10^10 J    0.1 kt  right: no
+    10  2022-03-24 03:43:42    1.9  -20.6  56.7 km  18.2 km/s    7.6 x 10^10 J   0.24 kt  right: no
+        2022-03-25 03:43:41    1.9  -20.6     - km     - km/s    2.1 x 10^10 J  0.076 kt  right: yes
+  [PASS] pairs.csv holds ten pairs and agrees with the list in every value
+  [PASS] the rule finds 8 pairs in the list, all but numbers 6 and 9
+  [PASS] minute and second agree within 1 s in 9 of the 10 pairs, the position in 6 of the 7 that have one,
+         and one or both in every pair
+  [PASS] pair 9: same position and energy, 12:05:16 apart on one day
+  [PASS] pair 6: the only one in the copy of 28 May 2025 if entries without a position may lie two months
+         apart
+  [PASS] of 576,201 combinations 12 agree in two of position, energy and clock time, 9 of them in Table 1
+    not in Table 1: 1995-01-04 04:16:17 and 1996-12-17 04:16:17
+    not in Table 1: 1999-04-26 09:49:26 and 2000-06-22 20:02:11
+    not in Table 1: 2000-09-24 06:57:19 and 2023-01-17 06:57:17
+  [PASS] in these 3 both entries have a report
+  [PASS] only the position is shared by 2004-09-03 and 2009-08-23 and by 2011-08-11 and 2011-08-31, all with a
+         report
+  [PASS] none of the 17 other entries without a report is among them
+  [PASS] 4 January 1995 and 17 December 1996: same clock time and energy, positions 4333 km apart
+  [PASS] 258 pictures in 151 reports, 2 of them in two reports: 1995.004.041617.pdf and 1996.352.041617.pdf
+
+Section 3.2. The same rule in shuffled lists (10,000 of each kind)
+  [PASS] positions and energies dealt out again: 0.14 pairs on average, at most 3
+  [PASS] the same without the ten entries that lack a report: 0.003 pairs on average
+  [PASS] random times of day: 0.016 pairs on average, at most 2
+  [PASS] random times of day: a pair like number 6 in 65 of 10,000 lists
+
+Section 3.3. Reports and origin of the pairs
+  [PASS] in all 10 pairs one entry has a report and the other has none
+  [PASS] two entries taken at random would both have one in 19 of 20 cases
+  [PASS] before the revision 853 of 929 entries up to 2022-08-21 had a report, none of the ten without one
+         today, the other entry in pairs 4 and 6
+  [PASS] revision of June 2025: of 1022 entries 824 kept their time and 198 moved, 155 of them by 1 s and none
+         by more than 22 minutes
+  [PASS] none of the moved entries stood at the time of a present report before, 197 did so afterwards
+  [PASS] 8 January 2014: moved by 57 km from 1.3 S, 147.6 E to 1.2 S, 147.1 E, the position in its report
+  [PASS] 15 entries were added, 12 for fireballs before 2025, all 12 at the time of a report and 8 of them in
+         the pairs
+  [PASS] the entry with the report is first seen on 29 June 2025, the other before, in pairs 1, 2, 3, 5, 7, 8,
+         9, 10
+  [PASS] pair 4: 15 May entered on 2015-07-29, 15 March on 2015-08-14 with the same values
+  [PASS] 15 May stands in the copies up to 2016-06-17 and again from 2022-03-28, those of 5.4 years between
+         hold 15 March alone
+  [PASS] pair 6: both entered on 2016-07-19 within 3 minutes, with equal energies up to the copy of 2025-05-28
+
+Section 4.2. 9 October 2017: the report of 00:46:32 and the flash of 12:51:48
+  [PASS] infrasound at I08BO and I41PY, 517 and 1132 km away: mean speeds of 0.31 and 0.31 km/s from 12:51:48
+  [PASS] it came from within 5 degrees of the listed position and would have taken 12.5 hours or more from
+         00:46:32
+  [PASS] GOES-16: 430 detections from 0.2 to 1.5 s after 12:51:48 at 18.9 S 64.2 W, 64 km from the listed
+         position
+  [PASS] the report of 00:46:32 matches the flash with 0.93, the best of 818 reports, the next reaches 0.89
+  [PASS] its background is 0.18 of its peak; not subtracted, the match is 0.87 and 14 reports reach more; with
+         four other estimates it is 0.92 to 0.93, always the best
+  [PASS] 3 maxima in the flash and 3 in the report, which coincide within 10 ms
+  [PASS] 83 other fireballs of 2019 to 2024: median 0.93 for the same fireball, 0.77 for different ones
+  [PASS] for 18 of them the right report is the best of all 818
+  [PASS] none of their flashes matches the report of 00:46:32 equally well
+  [PASS] without the subtraction the medians are 0.93 and 0.77, the right report is the best for 18, but 1 of
+         the 83 flashes matches the report of 00:46:32 better (0.880) than the right one (0.867)
+
+Section 4.3. March 2022: infrasound at Ascension Island
+  [PASS] the listed position lies 1289 km away at a bearing of 327 degrees, so sound at 0.34 to 0.24 km/s
+         takes 63 to 90 minutes
+  [PASS] 49 other nights from 2022-02-26 to 2022-04-20: highest F ratio 3.3 in the median, 7.0 at most
+  [PASS] 25 March: 11.6 from 327 degrees with 8 sensors, above all other nights
+  [PASS] above 7.0 from 70 to 74 minutes after the flash, mean speed 0.29 to 0.31 km/s
+  [PASS] 24 March: 3.2 from 336 degrees, reached on 26 of 49 other nights
+  [PASS] the recording of 25 March added to that of 24 March gives 8.0 from 327 degrees
+
+Section 4.4. The other seven pairs: April 2011, the order in which the rows were entered
+  [PASS] 693 rows with a time stamp, 537 of the 692 steps at most a minute long; in 12 of 19 sessions of ten
+         or more rows, with 296 rows, the day of the month rises
+    2011-04-27 20:38:09 stands between 2011-05-16 and 2011-02-21
+    2011-04-17 11:21:44 stands between 2008-09-09 and 2011-08-11
+    2011-04-27 11:21:44 stands between 2008-02-16 and 2011-08-18
+  [PASS] the day falls back 7 times, 4 times where a new list begins and 3 times after a row of pairs 6 and 7
+  [PASS] the entry of 2 June 2002 stands between 2002-04-02 and 2002-04-03, where day 2 belongs and day 6 does
+         not
+  [PASS] day 17 fits the places of both rows dated 27 April, neither day fits that of the row dated 17 April
+  [PASS] in pairs 1, 5, 8 the older entry lies exactly 2 hours before the report
+
+Section 5. Consequences
+  [PASS] 10 surplus entries in a list of 1074
+  [PASS] 119 entries reach 1 kt, only number 2 of the pairs is among them
+  [PASS] only the entry without a report gives an altitude in pairs 3, 4, 7, 10 and a speed in pairs 3, 4, 10
+
+54 of 54 checks passed
